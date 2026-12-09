@@ -1,0 +1,631 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rohit Chouhan | Full Stack Java Developer</title>
+
+    <meta name="description"
+          content="Portfolio of Rohit Chouhan, Full Stack Java Developer. Explore skills, projects and professional background.">
+
+    <meta name="author" content="Rohit Chouhan">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <a href="#home" class="logo">
+        Rohit<span>.</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="eyebrow">HELLO, I'M</p>
+
+        <h1>Rohit <span>Chouhan</span></h1>
+
+        <h2>Full Stack Java Developer</h2>
+
+        <p class="hero-description">
+            I am a passionate developer interested in building
+            modern, responsive and user-friendly web applications
+            using Java, Spring Boot and modern web technologies.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="primary-btn">
+                Explore My Work
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a th:href="@{/resume/Rohit_Chouhan_Resume.pdf}"
+               class="secondary-btn" download>
+                <i class="fa-solid fa-download"></i>
+                Download Resume
+            </a>
+
+        </div>
+
+        <div class="social-links">
+
+            <a href="https://github.com/rohitchouhan19"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <!-- Replace with your actual LinkedIn profile URL -->
+            <a href="https://www.linkedin.com/in/rohit-chouhan19"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="mailto:rohitchouhan7898@gmail.com"
+               aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <div class="image-circle">
+
+            <img th:src="@{/images/profile.jpg}"
+                 alt="Rohit Chouhan"
+                 onerror="this.style.display='none';">
+
+            <div class="image-placeholder">
+                RC
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about" class="section">
+
+    <p class="section-label">GET TO KNOW ME</p>
+
+    <h2>About <span>Me</span></h2>
+
+    <div class="about-container">
+
+        <div class="about-text">
+
+            <p>
+                Hello! I am Rohit Chouhan, a BCA graduate and
+                aspiring Full Stack Java Developer.
+            </p>
+
+            <p>
+                I enjoy developing web applications, learning
+                new technologies and solving real-world problems
+                through programming.
+            </p>
+
+            <p>
+                My technical interests include Java, Spring Boot,
+                Hibernate, MySQL, HTML, CSS and JavaScript.
+                I continuously work on improving my programming
+                and problem-solving skills.
+            </p>
+
+        </div>
+
+        <div class="about-info">
+
+            <div class="info-card">
+                <i class="fa-solid fa-user-graduate"></i>
+                <div>
+                    <h3>Education</h3>
+                    <p>Bachelor of Computer Applications</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <i class="fa-solid fa-code"></i>
+                <div>
+                    <h3>Specialization</h3>
+                    <p>Full Stack Java Development</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h3>Location</h3>
+                    <p>Pune, Maharashtra, India</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills" class="section">
+
+    <p class="section-label">WHAT I WORK WITH</p>
+
+    <h2>Technical <span>Skills</span></h2>
+
+    <p class="section-description">
+        Technologies and tools I have worked with or explored.
+    </p>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <i class="fa-brands fa-java"></i>
+            <h3>Java</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>C / C++</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-python"></i>
+            <h3>Python</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-js"></i>
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML5</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS3</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-leaf"></i>
+            <h3>Spring Boot</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-database"></i>
+            <h3>Hibernate</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-plug"></i>
+            <h3>JDBC</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-database"></i>
+            <h3>MySQL</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-database"></i>
+            <h3>Oracle</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-bootstrap"></i>
+            <h3>Bootstrap</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-react"></i>
+            <h3>React</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-php"></i>
+            <h3>PHP</h3>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-node-js"></i>
+            <h3>Node.js</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section id="education" class="section">
+
+    <p class="section-label">MY BACKGROUND</p>
+
+    <h2>My <span>Education</span></h2>
+
+    <div class="education-card">
+
+        <div class="education-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+        <div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>Graduate</p>
+            <span>Computer Applications</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects" class="section">
+
+    <p class="section-label">MY RECENT WORK</p>
+
+    <h2>Featured <span>Projects</span></h2>
+
+    <p class="section-description">
+        Some applications and development projects I have worked on.
+    </p>
+
+    <div class="projects-grid">
+
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-card">
+
+            <div class="project-icon">
+                <i class="fa-solid fa-briefcase"></i>
+            </div>
+
+            <h3>Job Portal</h3>
+
+            <p>
+                A web-based job portal where users can explore
+                job opportunities and submit applications.
+                Includes job management and application features.
+            </p>
+
+            <div class="project-tags">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>MySQL</span>
+                <span>Thymeleaf</span>
+            </div>
+
+            <a href="https://github.com/rohitchouhan19"
+               target="_blank" rel="noopener noreferrer"
+               class="project-link">
+                Explore GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+
+        <div class="project-card">
+
+            <div class="project-icon">
+                <i class="fa-solid fa-ticket"></i>
+            </div>
+
+            <h3>Event Entry Management System</h3>
+
+            <p>
+                An automated event registration system that
+                generates unique registration tokens and
+                participant passes with email delivery.
+            </p>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Google Apps Script</span>
+            </div>
+
+            <a href="https://github.com/rohitchouhan19"
+               target="_blank" rel="noopener noreferrer"
+               class="project-link">
+                Explore GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+
+            <div class="project-icon">
+                <i class="fa-solid fa-laptop-code"></i>
+            </div>
+
+            <h3>My Portfolio Website</h3>
+
+            <p>
+                A personal developer portfolio designed to
+                showcase my professional profile, technical
+                skills, education and development projects.
+            </p>
+
+            <div class="project-tags">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>Thymeleaf</span>
+                <span>CSS</span>
+            </div>
+
+            <a href="https://github.com/rohitchouhan19"
+               target="_blank" rel="noopener noreferrer"
+               class="project-link">
+                Explore GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TOOLS SECTION -->
+
+<section class="section">
+
+    <p class="section-label">MY WORKSPACE</p>
+
+    <h2>Tools & <span>Platforms</span></h2>
+
+    <div class="tools-grid">
+
+        <div class="tool-item">
+            <i class="fa-solid fa-code"></i>
+            <span>VS Code</span>
+        </div>
+
+        <div class="tool-item">
+            <i class="fa-solid fa-leaf"></i>
+            <span>Spring Tool Suite</span>
+        </div>
+
+        <div class="tool-item">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Postman</span>
+        </div>
+
+        <div class="tool-item">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+        </div>
+
+        <div class="tool-item">
+            <i class="fa-solid fa-database"></i>
+            <span>MySQL Workbench</span>
+        </div>
+
+        <div class="tool-item">
+            <i class="fa-solid fa-file-excel"></i>
+            <span>MS Excel</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact" class="section contact-section">
+
+    <p class="section-label">GET IN TOUCH</p>
+
+    <h2>Let's <span>Connect</span></h2>
+
+    <p>
+        Have an opportunity, project idea or want to connect?
+        Feel free to reach out through email or social media.
+    </p>
+
+    <a href="mailto:rohitchouhan7898@gmail.com"
+       class="primary-btn">
+        <i class="fa-solid fa-envelope"></i>
+        Contact Me
+    </a>
+
+    <div class="contact-details">
+
+        <div>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:rohitchouhan7898@gmail.com">
+                rohitchouhan7898@gmail.com
+            </a>
+        </div>
+
+        <div>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Pune, Maharashtra, India</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        Rohit<span>.</span>
+    </div>
+
+    <p>
+        Building ideas into web applications.
+    </p>
+
+    <div class="footer-social">
+
+        <a href="https://github.com/rohitchouhan19"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/rohit-chouhan19"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a href="mailto:rohitchouhan7898@gmail.com"
+           aria-label="Email">
+            <i class="fa-solid fa-envelope"></i>
+        </a>
+
+    </div>
+
+    <p class="copyright">
+        © <span id="currentYear">2026</span> Rohit Chouhan.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- BACK TO TOP BUTTON -->
+
+<a href="#home" class="back-to-top" id="backToTop"
+   aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</a>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+    // Mobile navigation
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+
+        navLinks.classList.toggle("active");
+
+        const isOpen = navLinks.classList.contains("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+        menuToggle.innerHTML = isOpen
+            ? '<i class="fa-solid fa-xmark"></i>'
+            : '<i class="fa-solid fa-bars"></i>';
+
+    });
+
+
+    // Close mobile menu after clicking a link
+
+    document.querySelectorAll(".nav-links a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            navLinks.classList.remove("active");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+            menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+
+        });
+
+    });
+
+
+    // Dynamic copyright year
+
+    document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+
+
+    // Back to top button
+
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function () {
+
+        if (window.scrollY > 400) {
+            backToTop.classList.add("show");
+        } else {
+            backToTop.classList.remove("show");
+        }
+
+    });
+
+</script>
+
+</body>
+</html>
